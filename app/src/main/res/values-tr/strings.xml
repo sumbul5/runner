@@ -226,112 +226,112 @@
     <string name="track_info_current_pace_label_miles">Mevcut tempo (dk/mil)</string>
     <!-- The smoothed pace counted from steps: U+2248 and a no-break space -->
     <string name="tracking_pace_approximate" translatable="false">≈&#160;%1$s</string>
-    <string name="tracking_pace_tile_a11y">Current pace: %1$s</string>
-    <string name="tracking_pace_tile_approx_a11y">Current pace, approximate from steps: %1$s</string>
-    <string name="tracking_pace_tile_no_data_a11y">Current pace: no data</string>
-    <string name="track_info_average_pace_label_km">Average pace (min/km)</string>
-    <string name="track_info_average_pace_label_miles">Average pace (min/mi)</string>
-    <string name="track_info_calories_label">Calories (kcal)</string>
+    <string name="tracking_pace_tile_a11y">Mevcut tempo: %1$s</string>
+    <string name="tracking_pace_tile_approx_a11y">Mevcut tempo, adımlardan yaklaşık: %1$s</string>
+    <string name="tracking_pace_tile_no_data_a11y">Mevcut tempo: veri yok</string>
+    <string name="track_info_average_pace_label_km">Ortalama tempo (dk/km)</string>
+    <string name="track_info_average_pace_label_miles">Ortalama tempo (dk/mil)</string>
+    <string name="track_info_calories_label">Kalori (kcal)</string>
     <string name="track_info_pulse_placeholder" translatable="false">--</string>
-    <string name="track_info_pulse_label">Pulse rate (beats/min)</string>
+    <string name="track_info_pulse_label">Nabız (bpm/dk)</string>
 
-    <string name="workout_details_basic_params">Basic parameters</string>
-    <string name="workout_details_charts">Charts</string>
-    <string name="workout_details_average_speed">Avg speed, km/h</string>
-    <string name="workout_details_calories">Calories</string>
+    <string name="workout_details_basic_params">Temel parametreler</string>
+    <string name="workout_details_charts">Grafikler</string>
+    <string name="workout_details_average_speed">Ort. hız, km/sa</string>
+    <string name="workout_details_calories">Kalori</string>
     <string name="workout_details_calories_value">%1$d kcal</string>
-    <string name="workout_details_tile_calories">Calories, kcal</string>
-    <string name="workout_details_tile_distance">Distance, km</string>
-    <string name="workout_details_tile_pace">Pace, min/km</string>
-    <string name="workout_details_btn_share">Share</string>
-    <string name="workout_details_btn_export_gpx">GPX export</string>
-    <string name="workout_details_btn_share_diagnostics">Share GPS diagnostics</string>
-    <string name="share_diagnostics_title">Share GPS diagnostics?</string>
-    <string name="share_diagnostics_message">The file contains the exact coordinates of this run, usually including where it started and ended (often your home). Anyone who gets it can see them. Share it only where you are comfortable, for example in a GitHub issue about a GPS problem.</string>
-    <string name="share_diagnostics_confirm">Share</string>
-    <string name="share_diagnostics_chooser">Share GPS diagnostics</string>
-    <string name="share_diagnostics_failed">Could not prepare the diagnostics file</string>
-    <string name="workout_details_btn_delete">Delete</string>
-    <string name="workout_favorite_add">Add to favorites</string>
-    <string name="workout_favorite_remove">Remove from favorites</string>
-    <string name="workout_favorite_added">Added to favorites</string>
-    <string name="workout_favorite_removed">Removed from favorites</string>
-    <string name="workout_details_pace_speed_chart_title">Pace / Speed</string>
-    <string name="workout_details_height_title">Elevation</string>
-    <string name="workout_details_pace_speed_title">Pace / Speed by segment</string>
-    <string name="workout_details_pace">Pace</string>
-    <string name="workout_details_speed">Speed</string>
-    <string name="workout_not_loaded">Workout not loaded</string>
-    <string name="track_no_data_export">No track data to export</string>
-    <string name="export_error">Export error: %1$s</string>
-    <string name="export_gpx_title">Export GPX</string>
-    <string name="gpx_file_ready">GPX file ready to export</string>
-    <string name="file_save_error">File save error: %1$s</string>
-    <string name="share_workout_title">Share workout</string>
-    <string name="workout_invalid_id">Error: invalid workout ID</string>
-    <string name="route_empty">Route is empty</string>
-    <string name="route_load_error">Error loading route</string>
-    <string name="route_not_saved">Route not saved</string>
-    <string name="delete_workout_title">Delete workout</string>
-    <string name="delete_workout_message">Are you sure you want to delete this workout? This action cannot be undone.</string>
-    <string name="chart_pace_label">Pace (min/km)</string>
-    <string name="chart_speed_label">Speed (km/h)</string>
-    <string name="chart_pace_value_km">%1$d:%2$02d min/km</string>
-    <string name="chart_speed_value_kmh">%1$.1f km/h</string>
-    <string name="chart_time_format">%d min</string>
-    <string name="chart_elevation_title">Elevation</string>
+    <string name="workout_details_tile_calories">Kalori, kcal</string>
+    <string name="workout_details_tile_distance">Mesafe, km</string>
+    <string name="workout_details_tile_pace">Tempo, dk/km</string>
+    <string name="workout_details_btn_share">Paylaş</string>
+    <string name="workout_details_btn_export_gpx">GPX dışa aktar</string>
+    <string name="workout_details_btn_share_diagnostics">GPS tanılamasını paylaş</string>
+    <string name="share_diagnostics_title">GPS tanılaması paylaşılsın mı?</string>
+    <string name="share_diagnostics_message">Bu dosya bu koşunun tam koordinatlarını içerir; genellikle başladığı ve bittiği yeri (çoğunlukla evinizi) de kapsar. Dosyayı alan herkes bunları görebilir. Yalnızca güvendiğiniz yerlerde paylaşın; örneğin bir GPS sorunuyla ilgili GitHub issue' sunda.</string>
+    <string name="share_diagnostics_confirm">Paylaş</string>
+    <string name="share_diagnostics_chooser">GPS tanılamasını paylaş</string>
+    <string name="share_diagnostics_failed">Tanılama dosyası hazırlanamadı</string>
+    <string name="workout_details_btn_delete">Sil</string>
+    <string name="workout_favorite_add">Favorilere ekle</string>
+    <string name="workout_favorite_remove">Favorilerden çıkar</string>
+    <string name="workout_favorite_added">Favorilere eklendi</string>
+    <string name="workout_favorite_removed">Favorilerden çıkarıldı</string>
+    <string name="workout_details_pace_speed_chart_title">Tempo / Hız</string>
+    <string name="workout_details_height_title">Yükseklik</string>
+    <string name="workout_details_pace_speed_title">Segment başına tempo / hız</string>
+    <string name="workout_details_pace">Tempo</string>
+    <string name="workout_details_speed">Hız</string>
+    <string name="workout_not_loaded">Antrenman yüklenmedi</string>
+    <string name="track_no_data_export">Dışa aktarılacak veri yok</string>
+    <string name="export_error">Dışa aktarma hatası: %1$s</string>
+    <string name="export_gpx_title">GPX dışa aktar</string>
+    <string name="gpx_file_ready">Dışa aktarılacak GPX dosyası hazır</string>
+    <string name="file_save_error">Dosya kaydetme hatası: %1$s</string>
+    <string name="share_workout_title">Antrenmanı paylaş</string>
+    <string name="workout_invalid_id">Hata: geçersiz antrenman kimliği</string>
+    <string name="route_empty">Rota boş</string>
+    <string name="route_load_error">Rota yüklenirken hata oluştu</string>
+    <string name="route_not_saved">Rota kaydedilmedi</string>
+    <string name="delete_workout_title">Antrenmanı sil</string>
+    <string name="delete_workout_message">Antrenmanı silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.</string>
+    <string name="chart_pace_label">Tempo (dk/km)</string>
+    <string name="chart_speed_label">Hız (km/sa)</string>
+    <string name="chart_pace_value_km">%1$d:%2$02d dk/km</string>
+    <string name="chart_speed_value_kmh">%1$.1f km/sa</string>
+    <string name="chart_time_format">%d dk</string>
+    <string name="chart_elevation_title">Yükseklik</string>
     <string name="chart_elevation_x_format">%.1f km</string>
     <string name="chart_elevation_y_format">%d m</string>
     <string name="unit_km">km</string>
     <string name="unit_m">m</string>
-    <string name="workout_share_text">🏃 Workout:
-📅 Date: %1$s
-📏 Distance: %2$s
-⏱ Time: %3$s
-🏃 Pace: %4$s
-🔥 Calories: %5$s
-#workout #running #health</string>
+    <string name="workout_share_text">🏃 Antrenman:
+📅 Tarih: %1$s
+📏 Mesafe: %2$s
+⏱ Süre: %3$s
+🏃 Tempo: %4$s
+🔥 Kalori: %5$s
+#antrenman #koşu #sağlık</string>
 
-    <string name="statistics_title">Statistics</string>
-    <string name="statistics_btn_export_csv">CSV export</string>
-    <string name="statistics_general">General statistics</string>
-    <string name="statistics_total_workouts_label">Total workouts:</string>
+    <string name="statistics_title">İstatistikler</string>
+    <string name="statistics_btn_export_csv">CSV dışa aktar</string>
+    <string name="statistics_general">Genel istatistikler</string>
+    <string name="statistics_total_workouts_label">Toplam antrenman:</string>
     <string name="statistics_count_zero" translatable="false">0</string>
-    <string name="statistics_total_distance_label">Total distance:</string>
-    <string name="statistics_total_time_label">Total time:</string>
-    <string name="statistics_total_moving_time_label">Moving time:</string>
-    <string name="statistics_total_calories_label">Total calories:</string>
-    <string name="statistics_best_results">Best results</string>
-    <string name="statistics_best_pace">Best pace:</string>
+    <string name="statistics_total_distance_label">Toplam mesafe:</string>
+    <string name="statistics_total_time_label">Toplam süre:</string>
+    <string name="statistics_total_moving_time_label">Hareket süresi:</string>
+    <string name="statistics_total_calories_label">Toplam kalori:</string>
+    <string name="statistics_best_results">En iyi sonuçlar</string>
+    <string name="statistics_best_pace">En iyi tempo:</string>
     <string name="statistics_pace_placeholder">--:-- /km</string>
-    <string name="statistics_maximum_distance">Maximum distance:</string>
+    <string name="statistics_maximum_distance">Maksimum mesafe:</string>
     <string name="statistics_distance_placeholder">0.00 km</string>
-    <string name="statistics_longest_training">Longest training session:</string>
+    <string name="statistics_longest_training">En uzun antrenman:</string>
     <string name="statistics_time_placeholder">00:00:00</string>
-    <string name="statistics_average_values">Average values</string>
-    <string name="statistics_average_pace_label">Average pace:</string>
+    <string name="statistics_average_values">Ortalama değerler</string>
+    <string name="statistics_average_pace_label">Ortalama tempo:</string>
     <string name="statistics_average_pace_placeholder">--:-- /km</string>
-    <string name="statistics_average_distance_label">Average distance:</string>
-    <string name="statistics_average_time_label">Average time:</string>
+    <string name="statistics_average_distance_label">Ortalama mesafe:</string>
+    <string name="statistics_average_time_label">Ortalama süre:</string>
     <string name="statistics_average_time_placeholder">00:00:00</string>
-    <string name="export_csv_title">Export CSV</string>
-    <string name="csv_file_ready">CSV file ready to export</string>
-    <string name="no_data_export">No data to export</string>
-    <string name="no_data_text">No data</string>
-    <string name="statistics_activity_label">Activity</string>
-    <string name="statistics_sessions_this_week_label">Training sessions this week:</string>
-    <string name="statistics_sessions_this_month_label">Training sessions this month:</string>
-    <string name="statistics_by_workout_type">By workout type</string>
-    <string name="statistics_message_no_data">There is no data to display. Start training sessions to see statistics.</string>
+    <string name="export_csv_title">CSV dışa aktar</string>
+    <string name="csv_file_ready">Dışa aktarılmaya hazır CSV dosyası</string>
+    <string name="no_data_export">Dışa aktarılacak veri yok</string>
+    <string name="no_data_text">Veri yok</string>
+    <string name="statistics_activity_label">Aktivite</string>
+    <string name="statistics_sessions_this_week_label">Bu haftaki antrenmanlar:</string>
+    <string name="statistics_sessions_this_month_label">Bu aydaki antrenmanlar:</string>
+    <string name="statistics_by_workout_type">Antrenman türüne göre</string>
+    <string name="statistics_message_no_data">Gösterilecek veri yok. İstatistikleri görmek için antrenman başlatın.</string>
 
-    <string name="workout_list_num_workouts">Training sessions</string>
+    <string name="workout_list_num_workouts">Antrenmanlar</string>
     <!-- The one-line totals above the list: "128 workouts · 1234.5 km · 5:06 /km" -->
-    <string name="workout_list_stat_workouts">workouts</string>
+    <string name="workout_list_stat_workouts">Antrenmanlar</string>
     <string name="workout_list_stat_pace">/km</string>
     <string name="workout_list_stat_separator" translatable="false">·</string>
-    <string name="workout_list_message_no_workouts">No training sessions yet</string>
-    <string name="workout_list_message_start_workout">Start training to create a record.</string>
-    <string name="workout_list_empty_start">Start workout</string>
+    <string name="workout_list_message_no_workouts">Henüz antrenman kaydı yok</string>
+    <string name="workout_list_message_start_workout">Kayıt oluşturmak için antrenman başlatın.</string>
+    <string name="workout_list_empty_start">Antrenman başlat</string>
     <string name="workout_list_content_description_empty">No workouts yet</string>
     <string name="workout_list_filter_favorites">Favorites</string>
     <string name="workout_list_message_no_favorites">No favorite routes yet</string>
